@@ -16,16 +16,16 @@
   },
   "dependencies": {
     "@monos/ui": "github:aa-blinov/monos-ui#78158dc01b46833d3f8b56b0922babf1985eaf91",
-    "lucide-svelte": "^0.302.0"
+    "lucide-svelte": "^1.0.1"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^3.1.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
-    "svelte": "^4.2.19",
-    "svelte-check": "^4.0.0",
-    "tailwindcss": "^3.4.17",
-    "vite": "^5.4.11"
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
   },
   "allowScripts": {
     "esbuild@0.21.5": true
